@@ -1,0 +1,5 @@
+*.sh text eol=lf
+Dockerfile text eol=lf
+render.yaml text eol=lf
+# The migration runner verifies the exact bytes of previously applied SQL.
+supabase/migrations/*.sql -text
