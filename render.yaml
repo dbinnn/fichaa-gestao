@@ -1,0 +1,33 @@
+# Review the paid compute plan in Render before creating the service.
+services:
+  - type: web
+    name: ficha-gestao-rocha
+    runtime: docker
+    plan: 1c-2g
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    preDeployCommand: node build/scripts/check-deploy.js && node build/scripts/check-pdf.js && node build/scripts/migrate.js
+    healthCheckPath: /api/ready
+    maxShutdownDelaySeconds: 300
+    autoDeployTrigger: "off"
+    numInstances: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DB_SSL
+        value: "true"
+      - key: PDF_READER
+        value: local
+      - key: TRUST_PROXY_HOPS
+        value: "1"
+      - key: SHUTDOWN_GRACE_MS
+        value: "250000"
+      - key: DATABASE_URL
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false

@@ -1,0 +1,69 @@
+{
+  "title": "Exemplos fictícios — não são clientes reais",
+  "records": [
+    {
+      "row_id": "exemplo-001",
+      "source": "empresas-exemplo.xlsx",
+      "sheet": "Exemplos",
+      "row_number": 2,
+      "internal_code": "EXEMPLO-001",
+      "legal_name": "EMPRESA FICTICIA DE EXEMPLO 001 LTDA",
+      "cnpj": "90000001000129",
+      "regime": "Lucro Real",
+      "has_ipi": null,
+      "is_active": true,
+      "trade_name": "",
+      "responsible": "",
+      "supervisor": "",
+      "source_note": "Dados fictícios para demonstração e testes. Não representam clientes."
+    },
+    {
+      "row_id": "exemplo-002",
+      "source": "empresas-exemplo.xlsx",
+      "sheet": "Exemplos",
+      "row_number": 3,
+      "internal_code": "EXEMPLO-002",
+      "legal_name": "EMPRESA FICTICIA DE EXEMPLO 002 LTDA",
+      "cnpj": "90000002000173",
+      "regime": "Lucro Presumido",
+      "has_ipi": null,
+      "is_active": true,
+      "trade_name": "",
+      "responsible": "",
+      "supervisor": "",
+      "source_note": "Dados fictícios para demonstração e testes. Não representam clientes."
+    },
+    {
+      "row_id": "exemplo-003",
+      "source": "empresas-exemplo.xlsx",
+      "sheet": "Exemplos",
+      "row_number": 4,
+      "internal_code": "EXEMPLO-003",
+      "legal_name": "EMPRESA FICTICIA DE EXEMPLO 003 LTDA",
+      "cnpj": "90000003000118",
+      "regime": "Lucro Real",
+      "has_ipi": null,
+      "is_active": true,
+      "trade_name": "",
+      "responsible": "",
+      "supervisor": "",
+      "source_note": "Dados fictícios para demonstração e testes. Não representam clientes."
+    },
+    {
+      "row_id": "exemplo-004",
+      "source": "empresas-exemplo.xlsx",
+      "sheet": "Exemplos",
+      "row_number": 5,
+      "internal_code": "EXEMPLO-004",
+      "legal_name": "EMPRESA FICTICIA DE EXEMPLO 004 LTDA",
+      "cnpj": "90000004000162",
+      "regime": "Simples Nacional",
+      "has_ipi": null,
+      "is_active": true,
+      "trade_name": "",
+      "responsible": "",
+      "supervisor": "",
+      "source_note": "Dados fictícios para demonstração e testes. Não representam clientes."
+    }
+  ]
+}
